@@ -107,7 +107,8 @@ async function executeOnce(c: GoldenCase): Promise<SingleRunOutput> {
 async function runCase(c: GoldenCase): Promise<CaseResult> {
   const t0 = Date.now();
   const first = await executeOnce(c);
-  let { exa, items, rerankTokens } = first;
+  const { exa, items } = first;
+  let { rerankTokens } = first;
 
   // Stability check: re-execute and compare top-N IDs against the first run.
   let stableDim: DimensionResult | undefined;

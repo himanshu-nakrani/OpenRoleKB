@@ -51,13 +51,14 @@
     "@types/node": "^25",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "@vitest/coverage-v8": "^5.0.4",
     "eslint": "^10",
-    "eslint-config-next": "16.3.6",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "testcontainers": "^12.0.2",
     "tsx": "^4.22.4",
-    "typescript": "^7",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitest": "^5.0.4"
   }
 }
